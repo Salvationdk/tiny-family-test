@@ -1,6 +1,6 @@
 # Repository-statistik: Salvationdk/tiny-family-test
 
-Senest kørt (UTC): **2026-12-13 19:00 UTC**
+Senest kørt (UTC): **2026-12-14 20:46 UTC**
 
 | Måling | Antal | Dækning |
 |---|---:|---|
